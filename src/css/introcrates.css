@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+.intro-crates {
+  position: relative;
+  width: 100%;
+}
+
+.intro-crates img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  filter: brightness(0.4);
+  display: block;
+}
+
+.crates-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #CBBF9D;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.crates-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.crates-content p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.crates-features {
+  display: flex;
+  justify-content: space-around;
+  text-align: left;
+  gap: 40px;
+}
+
+.crates-features ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.crates-features li {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* --- Responsive breakpoints --- */
+
+/* Desktop pilna versija, mobile trumpa */
+.desktop-features {
+  display: flex;
+}
+.mobile-features {
+  display: none;
+}
+
+/* 1440px */
+@media (max-width: 1440px) {
+  .crates-content h1 {
+    font-size: 42px;
+  }
+  .crates-content p {
+    font-size: 18px;
+  }
+  .crates-features li {
+    font-size: 16px;
+  }
+}
+
+/* 1280px */
+@media (max-width: 1280px) {
+  .crates-content h1 {
+    font-size: 38px;
+  }
+  .crates-content p {
+    font-size: 17px;
+  }
+}
+
+/* 1195px */
+@media (max-width: 1195px) {
+  .crates-content h1 {
+    font-size: 35px;
+  }
+  .crates-content p {
+    font-size: 16px;
+  }
+}
+
+/* 990px */
+@media (max-width: 990px) {
+  .crates-content h1 {
+    font-size: 30px;
+  }
+  .crates-content p {
+    font-size: 15px;
+  }
+}
+
+/* 835px – Mobile switch */
+@media (max-width: 835px) {
+  .desktop-features {
+    display: none;
+  }
+  .mobile-features {
+    display: block;
+  }
+
+  .crates-content h1 {
+    font-size: 28px;
+  }
+  .crates-content p {
+    font-size: 15px;
+  }
+  .crates-features {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+}
+
+/* 767px */
+@media (max-width: 767px) {
+  .crates-content h1 {
+    font-size: 25px;
+  }
+  .crates-features li {
+    font-size: 14px;
+  }
+}
+
+/* 560px */
+@media (max-width: 560px) {
+  .crates-content h1 {
+    font-size: 22px;
+  }
+  .crates-content p {
+    font-size: 14px;
+  }
+  .crates-features li {
+    font-size: 13px;
+  }
+}
+
+/* 480px */
+@media (max-width: 480px) {
+  .crates-content h1 {
+    font-size: 20px;
+  }
+  .crates-content p {
+    font-size: 13px;
+  }
+  .crates-features li {
+    font-size: 12px;
+  }
+}
+
+/* 435px */
+@media (max-width: 435px) {
+  .intro-crates {
+    position: relative;
+    width: 100%;
+    background-color: black; /* fallback spalva */
+    overflow: hidden; /* pašalina baltą liniją */
+  }
+
+  .intro-crates img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Paliekam absolute, kad tekstas liktų ant viršaus */
+  .crates-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    padding: 10px;
+    width: 90%;
+  }
+
+  .crates-content h1 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .crates-content p {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+
+  .mobile-features {
+    display: block;
+  }
+
+  .crates-features {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .crates-features li {
+    font-size: 11px;
+    text-align: center;
+  }
+}
+
+/* 390px */
+@media (max-width: 390px) {
+  .crates-content h1 {
+    font-size: 17px;
+  }
+  .crates-content p {
+    font-size: 11px;
+  }
+  .crates-features li {
+    font-size: 10px;
+  }
+}
+
+/* 360px */
+@media (max-width: 360px) {
+  .crates-content h1 {
+    font-size: 16px;
+  }
+  .crates-content p {
+    font-size: 10px;
+  }
+  .crates-features li {
+    font-size: 9px;
+  }
+}

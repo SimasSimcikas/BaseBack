@@ -1,0 +1,221 @@
+
+.backpacks-main {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #2C3E2B;
+}
+
+.backpacks-main h1 {
+    padding-bottom: 20px;
+    color: #CBBF9D;
+    font-size: 72px;
+}
+
+.hiking-photo {
+    width: 300px;
+}
+
+.backpacks-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+.backpacks-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #CBBF9D;
+    font-size: xx-large;
+}
+
+.backs-box {
+    display: flex;
+    gap: 20px;
+}
+
+.backs-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #5C4738;
+    padding: 10px;
+    border-radius: 10px;
+    color: #CBBF9D;
+    gap: 10px;
+}
+
+.backs-div span{
+    font-size: x-large;
+}
+
+.backs-div:hover {
+    cursor: pointer;
+    color: #E67E22;
+}
+
+.backpack-detail {
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    opacity: 0;
+    transform: translateY(-20px);
+    pointer-events: none;
+    height: 0;
+    overflow: hidden;
+}
+  
+.backpack-detail.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+    height: auto;
+    margin-top: 40px;
+}
+  
+.detail-content {
+    background-color: #2C3E2B;
+    color: #CBBF9D;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+  
+.detail-content img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+  
+
+@media (max-width:1700px) {
+    .hiking-photo {
+        width: 250px;
+    }
+}
+@media (max-width:1440px) {
+    .hiking-photo {
+        width: 225px;
+    }
+}
+@media (max-width:1360px) {
+    .hiking-photo {
+        width: 200px;
+    }
+}
+@media (max-width:1330px) {
+    .backpacks-main h1 {
+        padding-bottom: 20px;
+        font-size: 68px;
+    }
+}
+@media (max-width:1282px) {
+    .hiking-photo {
+        width: 175px;
+    }
+}
+@media (max-width:1244px) {
+    .backpacks-main h1 {
+        padding-bottom: 20px;
+        font-size: 50px;
+    }
+    .hiking-photo {
+        width: 175px;
+    }
+}
+@media (max-width:1195px) {
+    .hiking-photo {
+        width: 150px;
+    }
+    .backpacks-intro h2{
+        font-size: 40px;
+    }
+
+}
+@media (max-width:923px) {
+    .backpacks-main h1 {
+        padding-bottom: 20px;
+        font-size: 45px;
+    }
+    .hiking-photo {
+        width: 130px;
+    }
+    .backpacks-intro {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        color: #CBBF9D;
+        font-size: x-large;
+    }
+}
+@media (max-width:835px) {
+    .backpacks-main h1 {
+        font-size: 40px;
+    }
+    .backpacks-intro {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        color: #CBBF9D;
+        font-size: large;
+    }
+    .hiking-photo {
+        width: 120px;
+    }
+}
+@media (max-width:767px) {
+    .backpacks-container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .backpacks-intro {
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+    .hiking-photo {
+        width: 150px;
+    }
+}
+
+@media (max-width: 747px) {
+    .backpacks-main h1{
+        text-align: center;
+    }
+}
+
+@media (max-width: 560px) {
+    .backs-box {
+      display: flex;
+      flex-direction: row;
+      overflow-x: auto;
+      overflow-y: hidden;
+      gap: 16px;
+      padding-bottom: 10px;
+      width: 100%;
+    }
+  
+    .backs-div {
+      min-width: 200px;
+      flex-shrink: 0;
+    }
+  
+    .backs-box::-webkit-scrollbar {
+      height: 6px;
+    }
+  
+    .backs-box::-webkit-scrollbar-thumb {
+      background-color: #CBBF9D;
+      border-radius: 3px;
+    }
+  
+    .backs-box::-webkit-scrollbar-track {
+      background: transparent;
+    }
+  }
+  

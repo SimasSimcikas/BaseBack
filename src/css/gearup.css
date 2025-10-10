@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+.Gearup-main {
+    display: flex;
+    flex-direction: column;
+    background-color: #1b1b1b;
+    color: #CBBF9D;
+    padding: 20px;
+    gap: 30px;
+}
+
+.Gearup-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Gearup-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.Gearup-box h5 {
+    font-size: larger;
+}
+
+/* .Gearup-item img{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.Gearup-item {
+    width: 220px;
+    height: 220px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+
+.Gearup-item {
+    width: 220px;
+    height: 220px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Gearup-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.Gearup-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* @media (max-width: 1190px) {
+    .Gearup-item img{
+        width: 200px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .Gearup-item img{
+        width: 190px;
+    }
+}
+
+@media (max-width: 1040px) {
+    .Gearup-item img{
+        width: 180px;
+    }
+}
+
+@media (max-width: 990px) {
+    .Gearup-item img{
+        width: 170px;
+    }
+}
+
+@media (max-width: 940px) {
+    .Gearup-item img{
+        width: 160px;
+    }
+}
+
+@media (max-width: 890px) {
+    .Gearup-item img{
+        width: 150px;
+    }
+}
+
+@media (max-width: 840px) {
+    .Gearup-item img{
+        width: 140px;
+    }
+}
+
+@media (max-width: 790px) {
+    .Gearup-item img{
+        width: 130px;
+    }
+}
+
+@media (max-width: 740px) {
+    .Gearup-item img{
+        width: 125px;
+    }
+}
+
+@media (max-width: 715px) {
+    .Gearup-item img{
+        width: 120px;
+    }
+}
+
+@media (max-width: 700px) {
+    .Gearup-intro {
+        text-align: center;
+    }
+    
+    .Gearup-container {
+      overflow-x: auto;
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      padding-bottom: 10px;
+    }
+  
+    .Gearup-container::-webkit-scrollbar {
+        height: 6px;
+      }
+
+    .Gearup-container::-webkit-scrollbar-thumb {
+        background-color: #CBBF9D;
+        border-radius: 3px;
+    }
+
+    .Gearup-box {
+      min-width: 150px;
+      flex: 0 0 auto;
+    }
+  
+    .Gearup-box h5 {
+      text-align: center;
+      font-size: 16px;
+    }
+  
+    .Gearup-item img{
+        width: 140px;
+    }
+
+  } */
+
+@media (max-width: 1190px) {
+    .Gearup-item {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .Gearup-item {
+        width: 190px;
+        height: 190px;
+    }
+}
+
+@media (max-width: 1040px) {
+    .Gearup-item {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+@media (max-width: 990px) {
+    .Gearup-item {
+        width: 170px;
+        height: 170px;
+    }
+}
+
+@media (max-width: 940px) {
+    .Gearup-item {
+        width: 160px;
+        height: 160px;
+    }
+}
+
+@media (max-width: 890px) {
+    .Gearup-item {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+@media (max-width: 840px) {
+    .Gearup-item {
+        width: 140px;
+        height: 140px;
+    }
+}
+
+@media (max-width: 790px) {
+    .Gearup-item {
+        width: 130px;
+        height: 130px;
+    }
+}
+
+@media (max-width: 740px) {
+    .Gearup-item {
+        width: 125px;
+        height: 125px;
+    }
+}
+
+@media (max-width: 715px) {
+    .Gearup-item {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 700px) {
+    .Gearup-intro {
+        text-align: center;
+    }
+
+    .Gearup-container {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        padding-bottom: 10px;
+    }
+
+    .Gearup-container::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    .Gearup-container::-webkit-scrollbar-thumb {
+        background-color: #CBBF9D;
+        border-radius: 3px;
+    }
+
+    .Gearup-box {
+        min-width: 150px;
+        flex: 0 0 auto;
+    }
+
+    .Gearup-box h5 {
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .Gearup-item {
+        width: 140px;
+        height: 140px;
+    }
+}
